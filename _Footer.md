@@ -1,2 +1,9 @@
-© <a xmlns:cc="http://creativecommons.org/ns#" href="https://volim-budoucnost.cz" property="cc:attributionName" rel="cc:attributionURL">Budoucnost</a>  
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" hreflang="en"><img alt="Licence Creative Commons v originálním anglickém znění" style="border-width:0;vertical-align:text-bottom" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br />Toto dílo je licencováno pod <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" hreflang="en">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+<p xmlns:dct="http://purl.org/dc/terms/" xmlns:cc="http://creativecommons.org/ns#">©
+<a rel="cc:attributionURL" href="https://volim-budoucnost.cz"><span rel="cc:attributionName">Budoucnost</span></a>
+|
+Licencováno pod
+<a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-ShareAlike 4.0 International License" hreflang"en" lang="en"
+><img alt="CC" height="11" src="https://search.creativecommons.org/static/img/cc_icon.svg" />
+<img alt="BY" height="11" src="https://search.creativecommons.org/static/img/cc-by_icon.svg" />
+<img alt="SA" height="11" src="https://search.creativecommons.org/static/img/cc-sa_icon.svg"
+/></a></p>
