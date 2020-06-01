@@ -1,2 +1,2 @@
-© Filip Zrůst  
+© <a xmlns:cc="http://creativecommons.org/ns#" href="https://volim-budoucnost.cz" property="cc:attributionName" rel="cc:attributionURL">Budoucnost</a>  
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" hreflang="en"><img alt="Licence Creative Commons v originálním anglickém znění" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br />Toto dílo je licencováno pod <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" hreflang="en">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
